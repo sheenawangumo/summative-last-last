@@ -1,0 +1,41 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Coffee R Us",
+      "description": "The go-to store for premium, ethically-sourced coffee from around the world.",
+      "phone_number": "555-5555",
+      "email": "admin@coffeerus.com",
+      "address": "123 Brew Street, Coffee City, CA 90210"
+    }
+  ],
+  "coffee": [
+    {
+      "id": 1,
+      "name": "Vanilla Bean",
+      "description": "Medium Roast with a smooth, nutty flavor and subtle vanilla undertones.",
+      "origin": "Colombia",
+      "roast": "Medium",
+      "price": 10.00,
+      "stock": 45
+    },
+    {
+      "id": 2,
+      "name": "House Blend",
+      "description": "Dark Roast with a rich, bold flavor perfect for espresso lovers.",
+      "origin": "Vietnam",
+      "roast": "Dark",
+      "price": 12.00,
+      "stock": 30
+    },
+    {
+      "id": 3,
+      "name": "Ethiopian Sunrise",
+      "description": "Light Roast bursting with bright citrus and floral notes.",
+      "origin": "Ethiopia",
+      "roast": "Light",
+      "price": 14.50,
+      "stock": 20
+    }
+  ]
+}
